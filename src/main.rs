@@ -82,7 +82,7 @@ fn main() {
         .add_plugins(DefaultPlugins.set(WindowPlugin {
             primary_window: Some(Window {
                 title: "Rubik's Cube Solver".into(),
-                resolution: (1200.0, 800.0).into(),
+                resolution: (1200.0_f32, 800.0_f32).into(),
                 ..default()
             }),
             ..default()
